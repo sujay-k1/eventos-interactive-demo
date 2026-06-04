@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EventOS — URL State Gallery</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#171717;background:#fbf8f7}*{box-sizing:border-box}body{margin:0;padding:36px}.wrap{max-width:1240px;margin:auto}.eyebrow{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#746e6b;font-weight:800}.title{font-size:38px;margin:8px 0 10px;letter-spacing:-1px}.sub{color:#716b68;line-height:1.55;max-width:820px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:28px}.card{background:white;border:1px solid #e8e1df;border-radius:16px;padding:18px;box-shadow:0 10px 24px rgba(55,40,34,.055)}h2{font-size:18px;margin:0 0 12px}a{display:block;color:#171717;text-decoration:none;border-top:1px solid #eee8e6;padding:10px 0;font-size:14px}a:hover{text-decoration:underline}.note{margin-top:28px;padding:16px 18px;border:1px solid #e8e1df;background:#fff;border-radius:14px;color:#5e5957;line-height:1.55}code{background:#f3efee;border-radius:5px;padding:2px 5px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">EventOS prototype helper</div>
+  <h1 class="title">URL state gallery</h1>
+  <p class="sub">Open deterministic states directly for review, screenshot capture and webpage-to-Figma import. Open the base URL without a query parameter for the session-persistent interactive workflow.</p>
+  <div class="grid">
+    <section class="card"><h2>Core screens</h2>
+      <a href="./?state=home">Event Home</a>
+      <a href="./?state=registration-empty">Registration · empty</a>
+      <a href="./?state=registration-draft">Registration · draft</a>
+      <a href="./?state=registration-ready">Registration · ready to publish</a>
+      <a href="./?state=registration-published-empty">Registration · published, zero records</a>
+      <a href="./?state=registration-published-populated">Registration · published, populated</a>
+      <a href="./?state=registration-paused">Registration · paused</a>
+      <a href="./?state=registration-closed">Registration · closed</a>
+    </section>
+    <section class="card"><h2>Ticketing workspace</h2>
+      <a href="./?state=ticketing-tickets-empty">Tickets · empty</a>
+      <a href="./?state=ticketing-ticket-create">Tickets · create overlay</a>
+      <a href="./?state=ticketing-tickets-populated">Tickets · populated</a>
+      <a href="./?state=ticketing-ticket-edit">Tickets · edit overlay</a>
+      <a href="./?state=ticketing-ticket-sold-out">Tickets · sold out selected</a>
+      <a href="./?state=ticketing-waitlist-active">Tickets · waitlist active</a>
+      <a href="./?state=ticketing-discounts-empty">Discounts · empty</a>
+      <a href="./?state=ticketing-discount-create">Discounts · create overlay</a>
+      <a href="./?state=ticketing-discounts-populated">Discounts · populated</a>
+      <a href="./?state=ticketing-passes-empty">Passes · empty</a>
+      <a href="./?state=ticketing-pass-create">Passes · create overlay</a>
+      <a href="./?state=ticketing-passes-populated">Passes · populated</a>
+      <a href="./?state=ticketing-gateway-empty">Payment gateway · empty</a>
+      <a href="./?state=ticketing-gateway-active">Payment gateway · active</a>
+    </section>
+    <section class="card"><h2>Ticketing ↔ builder linkage</h2>
+      <a href="./?state=builder-ticket-disabled">Builder · disabled ticket helper</a>
+      <a href="./?state=builder-ticket-configured">Builder · ticket question configured</a>
+      <a href="./?state=builder-ticket-validation">Builder · ticket validation drawer</a>
+      <a href="./?state=builder-ticket-preview">Builder · ticket card preview</a>
+      <a href="./?state=builder-ticket-preview-discount">Builder · preview with discount code</a>
+    </section>
+    <section class="card"><h2>Builder states</h2>
+      <a href="./?state=builder-default">Builder · default toolbar</a>
+      <a href="./?state=builder-section">Builder · section toolbar</a>
+      <a href="./?state=builder-question">Builder · question toolbar</a>
+      <a href="./?state=builder-helper-text">Builder · editable helper text</a>
+      <a href="./?state=builder-validation">Builder · validation overlay</a>
+      <a href="./?state=builder-list-validation">Builder · list validation</a>
+      <a href="./?state=builder-condition">Builder · multiple AND / OR conditions</a>
+      <a href="./?state=builder-multi-select">Builder · multi-select question</a>
+      <a href="./?state=builder-preview">Builder · interactive preview</a>
+      <a href="./?state=builder-preview-errors">Builder · preview errors</a>
+      <a href="./?state=builder-native-pickers">Builder · native date and time pickers</a>
+      <a href="./?state=builder-dropdown-open">Builder · custom dropdown open</a>
+      <a href="./?state=builder-date-time-errors">Builder · date and time errors</a>
+      <a href="./?state=builder-rearrange">Builder · rearrange overlay</a>
+    </section>
+    <section class="card"><h2>Configuration and publishing</h2>
+      <a href="./?state=builder-configure">Builder · configuration incomplete</a>
+      <a href="./?state=builder-configure-ready">Builder · configuration ready</a>
+      <a href="./?state=builder-published">Builder · published and locked</a>
+      <a href="./?state=builder-paused">Builder · responses paused</a>
+      <a href="./?state=builder-closed">Builder · registration window ended</a>
+    </section>
+    <section class="card"><h2>Participant tab variants</h2>
+      <a href="./?state=registration-published-populated&tab=attendees">Attendees · populated</a>
+      <a href="./?state=registration-published-populated&tab=speakers">Speakers · populated</a>
+      <a href="./?state=registration-published-populated&tab=sponsors">Sponsors · populated</a>
+      <a href="./?state=registration-published-populated&tab=exhibitors">Exhibitors · populated</a>
+    </section>
+  </div>
+  <div class="note"><strong>Tip:</strong> Run the local server, then visit <code>http://localhost:8000/states.html</code>. Opening a <code>?state=</code> URL creates a deterministic capture state. Opening <code>http://localhost:8000</code> without a query parameter returns to the session-persistent interactive demo.</div>
+</div>
+</body>
+</html>
