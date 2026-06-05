@@ -1,16 +1,24 @@
-EventOS interactive demo v12 — smoke-test results
+EventOS interactive demo v13 — verification summary
 
-Validation completed with Node syntax checks and headless Chromium interaction tests using an in-memory sessionStorage mock.
+Completed checks:
+- JavaScript syntax validation passed with `node --check app.js`.
+- Static render verification passed for `?state=home`.
+  - Seven setup items render: Event type, Venue, Agenda, Speakers, Sponsors, Stays and Badges.
+  - Setup count renders as 2 / 7.
+  - Exactly two Event Home workspaces remain interactive: Ticketing & Monetization and Registration.
+  - Placeholder `data-toast` interactions are absent.
+- Static render verification passed for `?state=ticketing-tickets-empty`.
+  - Header context renders as Tech Summit 2024 › Ticketing & Monetization.
+- Static render verification passed for `?state=registration-empty`.
+  - Header context renders as Tech Summit 2024 › Registration.
+- Static render verification passed for `?state=builder-configure-ready`.
+  - Registration acknowledgement grouping renders.
+  - Email message, sender subtext and Setup SMTP placeholder render.
+  - Email and SMS toggles render as grouped acknowledgement controls.
+- Static render verification passed for `?state=builder-condition`.
+  - AND / OR selector renders between condition cards.
+  - Secondary condition retains a Remove condition action.
 
-PASS: app.js parses successfully with `node --check`.
-PASS: Configuration drawer opens from the builder without replacing the modal shell.
-PASS: Publish is disabled before required configuration is saved.
-PASS: Primary identifier dropdown is populated from current form fields, including Email ID.
-PASS: Registration end date, success/failure messages, and confirmation-message configuration persist in session state.
-PASS: Saving a valid configuration closes the drawer and enables Publish.
-PASS: Publishing locks the builder into Preview mode.
-PASS: Published Edit and Configure buttons are disabled with the tooltip: Editing not allowed once published.
-PASS: Published mode exposes Pause responses and End registration window.
-PASS: Paused mode exposes Resume responses and End registration window.
-PASS: End registration window moves the builder into a locked ended state.
-PASS: A paid-ticket question without an active live gateway keeps Publish disabled and surfaces the correct payment-gateway blocker.
+Notes:
+- Browser-level visual review should still be completed locally after extraction.
+- Keep the existing repository `figma-capture.js` file when applying this overlay update.

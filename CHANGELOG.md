@@ -41,3 +41,12 @@
 - Added publish-readiness checks and disabled Publish state.
 - Locked published forms into interactive Preview mode.
 - Added Pause responses, Resume responses and End registration window lifecycle controls.
+
+## v13 — shell consistency and side-panel hierarchy
+
+- Removed placeholder click interactions for areas outside the assignment scope.
+- Updated Event Home setup rail to Event type, Venue, Agenda, Speakers, Sponsors, Stays and Badges.
+- Made the Event Home right rail sticky with a flexible, scrollable setup card and a content-hugging Budgeting & approvals card.
+- Added the Tech Summit 2024 context prefix to Registration and Ticketing & Monetization workspace headers.
+- Regrouped registration acknowledgements, email copy, sender subtext, SMTP placeholder and SMS confirmation in Configuration.
+- Moved AND / OR controls between conditional-logic rule cards to clarify rule hierarchy.

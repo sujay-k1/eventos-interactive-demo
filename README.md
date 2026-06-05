@@ -1,11 +1,11 @@
-# EventOS Interactive Demo v11
+# EventOS Interactive Demo v13
 
 Static HTML/CSS/JavaScript prototype for the EventOS assignment. No dependencies or build step are required.
 
 ## Run
 
 ```bash
-cd eventos-interactive-demo-v11
+cd eventos-interactive-demo-v13
 python3 -m http.server 8000
 ```
 
@@ -17,7 +17,7 @@ http://localhost:8000
 
 On macOS, you can also double-click `start_demo.command`.
 
-Extract this ZIP into a new folder rather than merging it into an older prototype directory. v10 uses a new browser-session key.
+Extract this ZIP into a new folder rather than merging it into an older prototype directory.
 
 ## New in v9: Ticketing & Monetization
 
@@ -163,3 +163,11 @@ Capture routes:
 - `?state=builder-published`
 - `?state=builder-paused`
 - `?state=builder-closed`
+
+
+## v13 shell and drawer refinements
+
+- Out-of-scope placeholder interactions have been removed.
+- Event Home uses a fixed right rail with seven setup items and a content-hugging Budgeting & approvals card.
+- Registration and Ticketing & Monetization headings include the event context.
+- Configuration acknowledgement fields and conditional-logic joins use the refined hierarchy.
